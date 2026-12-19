@@ -19,8 +19,8 @@ publishes a daily Bible verse as a sensor. It works by calling the
 **YouVersion Platform API** (`https://api.youversion.com/v1`) with an App Key
 you request yourself directly from YouVersion.
 
-This is an independent project built by a hobbyist for personal, non-commercial
-use. It is **not** a product of, and is **not distributed, reviewed, or
+An independent project, built by a Christian for personal use, with the help of
+AI (Claude). It is **not** a product of, and is **not distributed, reviewed, or
 supported by**, the company behind that API.
 
 ---

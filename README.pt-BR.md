@@ -19,8 +19,8 @@ que publica o versículo do dia como um sensor. Ela usa a **API da Plataforma
 YouVersion** (`https://api.youversion.com/v1`) com uma App Key que você mesmo
 pede direto à YouVersion.
 
-É um projeto independente, feito por um hobbysta para uso pessoal e não
-comercial. **Não** é um produto da empresa responsável por essa API e **não**
+Projeto independente, feito por um cristão para uso pessoal, com a ajuda de IA
+(Claude). **Não** é um produto da empresa responsável por essa API e **não**
 é distribuído, revisado nem suportado por ela.
 
 ---
