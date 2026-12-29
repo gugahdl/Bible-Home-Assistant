@@ -4,7 +4,7 @@
 
 # 📖 Versículo do Dia para Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Validate](https://github.com/gugahdl/Bible-Home-Assistant/actions/workflows/validate.yml/badge.svg)](https://github.com/gugahdl/Bible-Home-Assistant/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -73,27 +73,29 @@ Se algo neste repositório ou na documentação parecer um lançamento oficial,
 
 ## Instalação (HACS)
 
-[![Abrir o Home Assistant e este repositório no HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gugahdl&repository=Bible-Home-Assistant&category=integration)
+1. No HACS, procure **Bible Verse of the Day** e baixe, ou abra direto por este
+   botão:
 
-O botão acima adiciona o repositório ao HACS com um clique. Ou manualmente:
+   [![Abrir o Home Assistant e este repositório no HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gugahdl&repository=Bible-Home-Assistant&category=integration)
 
-1. No HACS, abra o menu de três pontos → **Repositórios personalizados**.
-2. Adicione `https://github.com/gugahdl/Bible-Home-Assistant` com a categoria
-   **Integração**.
-3. Procure **Bible Verse of the Day** no HACS e baixe.
-4. **Reinicie o Home Assistant.**
-5. Vá em **Configurações → Dispositivos e serviços → Adicionar integração**
+2. **Reinicie o Home Assistant.**
+3. Vá em **Configurações → Dispositivos e serviços → Adicionar integração**
    e procure **Bible Verse of the Day**, ou use este botão:
 
    [![Abrir o Home Assistant e começar a configurar a integração.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=verse_of_the_day)
 
-6. Cole a sua **App Key** e escolha um **idioma** (ex.: `por`, `eng`, `spa`).
-7. Escolha **uma ou mais versões da Bíblia** na lista. Só aparecem as versões
+4. Cole a sua **App Key** e escolha um **idioma** (ex.: `por`, `eng`, `spa`).
+5. Escolha **uma ou mais versões da Bíblia** na lista. Só aparecem as versões
    liberadas para a sua App Key naquele idioma.
 
 Cada versão escolhida vira um dispositivo com o seu próprio sensor (ex.: um
 para NVI, outro para ARC). Adicione ou remova versões quando quiser pelo
-botão **Configurar** da integração. A App Key só é pedida uma vez, no passo 6.
+botão **Configurar** da integração. A App Key só é pedida uma vez, no passo 4.
+
+> **Não apareceu na busca do HACS?** Adicione como repositório personalizado:
+> no HACS, abra o menu de três pontos → **Repositórios personalizados** e
+> adicione `https://github.com/gugahdl/Bible-Home-Assistant` com a categoria
+> **Integração**. Depois continue do passo 1.
 
 ---
 
