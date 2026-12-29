@@ -29,6 +29,9 @@ from homeassistant.helpers.selector import (
     SelectSelector,
     SelectSelectorConfig,
     SelectSelectorMode,
+    TextSelector,
+    TextSelectorConfig,
+    TextSelectorType,
 )
 
 from .const import (
@@ -55,6 +58,9 @@ _PAGE_SIZE = 99
 
 
 _PLACEHOLDERS = {"developer_url": DEVELOPER_URL}
+
+# Masked in the UI: the App Key is a credential.
+_APP_KEY_SELECTOR = TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD))
 
 
 def _key_unique_id(app_key: str) -> str:
@@ -229,7 +235,7 @@ class VerseOfTheDayConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
 
         schema = vol.Schema(
             {
-                vol.Required(CONF_APP_KEY): str,
+                vol.Required(CONF_APP_KEY): _APP_KEY_SELECTOR,
                 vol.Required(
                     CONF_LANGUAGE, default=DEFAULT_LANGUAGE_RANGE
                 ): SelectSelector(
@@ -341,7 +347,7 @@ class VerseOfTheDayConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
 
         return self.async_show_form(
             step_id="reauth_confirm",
-            data_schema=vol.Schema({vol.Required(CONF_APP_KEY): str}),
+            data_schema=vol.Schema({vol.Required(CONF_APP_KEY): _APP_KEY_SELECTOR}),
             errors=errors,
             description_placeholders=_PLACEHOLDERS,
         )

@@ -6,6 +6,7 @@ from unittest.mock import patch
 from homeassistant import config_entries
 from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResultType
+from homeassistant.helpers.selector import TextSelector, TextSelectorType
 from pytest_homeassistant_custom_component.test_util.aiohttp import (
     AiohttpClientMocker,
 )
@@ -19,6 +20,14 @@ from custom_components.verse_of_the_day.const import (
     CONF_VERSIONS,
     DOMAIN,
 )
+
+
+def _assert_app_key_masked(result) -> None:
+    """The App Key field must be a password selector, not plain text."""
+    selector = result["data_schema"].schema[CONF_APP_KEY]
+    assert isinstance(selector, TextSelector)
+    assert selector.config["type"] == TextSelectorType.PASSWORD
+
 
 BIBLES = {
     "data": [
@@ -39,6 +48,7 @@ async def test_full_user_flow(
     )
     assert result["type"] is FlowResultType.FORM
     assert result["step_id"] == "user"
+    _assert_app_key_masked(result)
 
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {CONF_APP_KEY: " key ", CONF_LANGUAGE: "por"}
@@ -124,6 +134,7 @@ async def test_reauth_updates_key(
 
     result = await entry.start_reauth_flow(hass)
     assert result["step_id"] == "reauth_confirm"
+    _assert_app_key_masked(result)
     with patch(
         "custom_components.verse_of_the_day.async_setup_entry", return_value=True
     ):
