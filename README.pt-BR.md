@@ -15,7 +15,7 @@ Bíblia que você escolher (NVI, ARC, NIV, …). Coloque no painel, ouça em voz
 alta com TTS ou receba no celular toda manhã.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/verse-image.webp" width="420" alt="Imagem do versículo em um painel do Home Assistant: Filipenses 1:6 sobre uma foto de folhas de outono"><br>
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/verse-image-pt.webp" width="420" alt="Imagem do versículo em um painel do Home Assistant: Filipenses 1:6 sobre uma foto de folhas de outono"><br>
   <sub>A <a href="#imagem-do-versículo">imagem do versículo</a> em um painel. Arte © YouVersion, não coberta pela licença deste repositório.</sub>
 </p>
 
@@ -153,8 +153,8 @@ show_image: false     # imagem do versículo do dia (quando o YouVersion tem)
 | `compact` | Uma linha com ícone, bom para painel de celular. Tocar abre os detalhes. |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-elegant.webp" width="330" alt="Card próprio no estilo elegant com Filipenses 1:6 e o aviso de copyright da NVI">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options.webp" width="360" alt="Editor do card: opções de estilo, link da Bíblia, copyright e imagem do versículo, com a prévia do card"><br>
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-elegant-pt.webp" width="330" alt="Card próprio no estilo elegant com Filipenses 1:6 e o aviso de copyright da NVI">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options-pt.webp" width="360" alt="Editor do card: opções de estilo, link da Bíblia, copyright e imagem do versículo, com a prévia do card"><br>
   <sub>À esquerda: o estilo <code>elegant</code>, com a versão NVI. À direita: o editor do card (aqui em inglês) com a imagem do versículo ligada (arte © YouVersion).</sub>
 </p>
 

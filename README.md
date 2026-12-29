@@ -15,8 +15,8 @@ you choose (NVI, ARC, NIV, …). Put it on a dashboard, read it aloud with
 TTS, or send it to your phone every morning.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/verse-image.webp" width="420" alt="Verse image on a Home Assistant dashboard: Philippians 1:6 in Portuguese over a photo of autumn leaves"><br>
-  <sub>The <a href="#verse-image">verse image</a> on a dashboard. Art © YouVersion, not covered by this repository's license.</sub>
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-image-en.webp" width="400" alt="Built-in card in the elegant style with the verse image: Philippians 1:6 in the NIV, with the copyright notice"><br>
+  <sub>The <a href="#lovelace--built-in-card">built-in card</a> with the <a href="#verse-image">verse image</a> on. Art © YouVersion, not covered by this repository's license.</sub>
 </p>
 
 A [Home Assistant](https://www.home-assistant.io/) custom integration that
@@ -153,9 +153,8 @@ show_image: false     # the day's verse art (when YouVersion has one)
 | `compact` | One row with an icon, good for phone dashboards. Tap opens details. |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-elegant.webp" width="330" alt="Built-in card in the elegant style showing Philippians 1:6 in Portuguese, with the NVI copyright notice">
-  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options.webp" width="360" alt="Card editor: style, Bible link, copyright and verse image options, with a preview of the card"><br>
-  <sub>Left: the <code>elegant</code> style, with the NVI version in Portuguese. Right: the card editor with <b>Show verse image</b> on (art © YouVersion).</sub>
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options-en.webp" width="460" alt="Card editor with Show copyright and Show verse image on, above a preview of the card"><br>
+  <sub>The card editor with <b>Show verse image</b> on (art © YouVersion).</sub>
 </p>
 
 After updating the integration, refresh the browser (or clear its cache)
