@@ -30,27 +30,6 @@ Projeto independente, feito por um cristão para uso pessoal, com a ajuda de IA
 
 ---
 
-## O que é (e o que não é)
-
-- **É:** um pequeno código que chama uma API pública para desenvolvedores e
-  mostra o resultado como um sensor do Home Assistant.
-- **Não é:** um app, plugin ou integração oficial publicado ou apoiado pela
-  YouVersion / Life.Church. Não existe parceria, patrocínio nem relação
-  comercial de nenhum tipo.
-- **Não** redistribui o texto bíblico: ele é buscado na hora com a *sua*
-  App Key e mostrado só no seu Home Assistant. Os atributos de texto, HTML e
-  copyright **não** são gravados no banco de histórico do Home Assistant
-  (veja [Histórico](#histórico)).
-- **Atribuição:** *Escrituras fornecidas pela YouVersion.* O aviso de
-  copyright de cada versão da Bíblia fica no atributo `copyright` do sensor.
-  Mostre-o junto com o versículo (os exemplos abaixo já fazem isso). O uso da
-  API está sujeito aos [Termos de Uso da YouVersion](https://platform.youversion.com/terms).
-
-Se algo neste repositório ou na documentação parecer um lançamento oficial,
-é um erro. Por favor, abra uma issue.
-
----
-
 ## Requisitos
 
 - Home Assistant **2024.11.0** ou mais novo
@@ -382,3 +361,8 @@ recorder:
 
 [MIT](LICENSE). O texto bíblico pertence à YouVersion e às respectivas
 editoras, e é usado conforme os Termos de Uso da YouVersion.
+
+> **Sem vínculo com a YouVersion / Life.Church.** Escrituras fornecidas pela
+> YouVersion. Os versículos são buscados com a sua própria App Key, e o uso
+> está sujeito aos [Termos de Uso da YouVersion](https://platform.youversion.com/terms).
+> Mostre o aviso de copyright de cada versão junto do versículo.

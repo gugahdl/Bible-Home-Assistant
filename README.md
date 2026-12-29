@@ -30,27 +30,6 @@ supported by**, the company behind that API.
 
 ---
 
-## What this is (and isn't)
-
-- **Is:** a small piece of code that calls a public developer API and shows
-  the result as a Home Assistant sensor.
-- **Is not:** an official app, plugin, or integration published or endorsed by
-  YouVersion / Life.Church. There is no partnership, sponsorship, or business
-  relationship of any kind.
-- **Does not** redistribute Bible text — it is fetched live with *your own*
-  App Key and shown only in your own Home Assistant instance. The verse text,
-  HTML and copyright attributes are **not** written to Home Assistant's
-  history database (see [History](#history)).
-- **Attribution:** *Scripture provided by YouVersion.* Each Bible version's
-  own copyright notice is exposed in the sensor's `copyright` attribute —
-  show it next to the verse (the examples below do). Use of the API is
-  subject to [YouVersion's Terms of Use](https://platform.youversion.com/terms).
-
-If anything in this repository or its documentation ever reads as if it were
-an official release, that's a mistake — please open an issue.
-
----
-
 ## Requirements
 
 - Home Assistant **2024.11.0** or newer
@@ -380,3 +359,8 @@ recorder:
 
 [MIT](LICENSE). Bible text belongs to YouVersion and the respective
 publishers and is used under YouVersion's Terms of Use.
+
+> **Not affiliated with YouVersion / Life.Church.** Scripture provided by
+> YouVersion. Verses are fetched with your own App Key, and use is subject to
+> [YouVersion's Terms of Use](https://platform.youversion.com/terms). Show each
+> version's copyright notice next to the verse.
