@@ -147,8 +147,8 @@ show_image: false     # imagem do versículo do dia (quando o YouVersion tem)
 | `elegant` | Degradê azul/roxo, versículo com serifa, referência em dourado. |
 | `compact` | Uma linha com ícone, bom para painel de celular. Tocar abre os detalhes. |
 
-O card aparece em português ou inglês conforme o idioma do seu Home
-Assistant. Depois de atualizar a integração, recarregue o navegador (ou limpe
+O card, o editor e o nome dele na lista de cards aparecem em português quando
+o Home Assistant está em português, e em inglês em qualquer outro idioma. Depois de atualizar a integração, recarregue o navegador (ou limpe
 o cache) se o card não aparecer de primeira.
 
 ## Painel: card Markdown

@@ -147,8 +147,10 @@ show_image: false     # the day's verse art (when YouVersion has one)
 | `elegant` | Blue/purple gradient, serif verse, reference in gold. |
 | `compact` | One row with an icon, good for phone dashboards. Tap opens details. |
 
-After updating the integration, refresh the browser (or clear its cache)
-if the card doesn't show up straight away.
+The card, its editor and its name in the card picker are in Portuguese when
+Home Assistant is in Portuguese, and in English for any other language.
+After updating the integration, refresh the browser (or clear its cache) if
+the card doesn't show up straight away.
 
 ## Lovelace — Markdown card
 

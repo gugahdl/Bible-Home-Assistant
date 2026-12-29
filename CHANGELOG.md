@@ -2,6 +2,14 @@
 
 🇧🇷 Português abaixo de cada versão. / English first, Portuguese below each version.
 
+## Unreleased
+
+**English**
+- **Card editor and card picker now follow Home Assistant's language:** Portuguese when Home Assistant is in Portuguese, English for any other language. Before, the editor was always in English and the picker used the browser's language. The style names in the editor are translated too.
+
+**Português**
+- **O editor do card e a lista de cards agora seguem o idioma do Home Assistant:** português quando o Home Assistant está em português, inglês em qualquer outro idioma. Antes, o editor aparecia sempre em inglês e a lista usava o idioma do navegador. Os nomes dos estilos no editor também foram traduzidos.
+
 ## 1.0.1
 
 **English**
