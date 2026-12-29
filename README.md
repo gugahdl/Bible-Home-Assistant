@@ -160,8 +160,10 @@ show_image: false     # the day's verse art (when YouVersion has one)
   <sub>The card editor with <b>Show verse image</b> on (art © YouVersion).</sub>
 </p>
 
-After updating the integration, refresh the browser (or clear its cache)
-if the card doesn't show up straight away.
+The card, its editor and its name in the card picker are in Portuguese when
+Home Assistant is in Portuguese, and in English for any other language.
+After updating the integration, refresh the browser (or clear its cache) if
+the card doesn't show up straight away.
 
 ## Lovelace — Markdown card
 

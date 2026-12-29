@@ -160,9 +160,10 @@ show_image: false     # imagem do versículo do dia (quando o YouVersion tem)
   <sub>À esquerda: o estilo <code>elegant</code>, com a versão NVI. À direita: o editor do card (aqui em inglês) com a imagem do versículo ligada (arte © YouVersion).</sub>
 </p>
 
-O card aparece em português ou inglês conforme o idioma do seu Home
-Assistant. Depois de atualizar a integração, recarregue o navegador (ou limpe
-o cache) se o card não aparecer de primeira.
+O card, o editor e o nome dele na lista de cards aparecem em português quando
+o Home Assistant está em português, e em inglês em qualquer outro idioma.
+Depois de atualizar a integração, recarregue o navegador (ou limpe o cache)
+se o card não aparecer de primeira.
 
 ## Painel: card Markdown
 
