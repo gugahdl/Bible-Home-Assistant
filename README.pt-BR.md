@@ -14,6 +14,11 @@ Mostra o versículo bíblico do dia no Home Assistant, na(s) versão(ões) da
 Bíblia que você escolher (NVI, ARC, NIV, …). Coloque no painel, ouça em voz
 alta com TTS ou receba no celular toda manhã.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/verse-image.webp" width="420" alt="Imagem do versículo em um painel do Home Assistant: Filipenses 1:6 sobre uma foto de folhas de outono"><br>
+  <sub>A <a href="#imagem-do-versículo">imagem do versículo</a> em um painel. Arte © YouVersion, não coberta pela licença deste repositório.</sub>
+</p>
+
 É uma integração personalizada do [Home Assistant](https://www.home-assistant.io/)
 que publica o versículo do dia como um sensor. Ela usa a **API da Plataforma
 YouVersion** (`https://api.youversion.com/v1`) com uma App Key que você mesmo
@@ -146,6 +151,12 @@ show_image: false     # imagem do versículo do dia (quando o YouVersion tem)
 | `classic` | Card simples nas cores do seu tema, versículo grande em itálico. |
 | `elegant` | Degradê azul/roxo, versículo com serifa, referência em dourado. |
 | `compact` | Uma linha com ícone, bom para painel de celular. Tocar abre os detalhes. |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-elegant.webp" width="330" alt="Card próprio no estilo elegant com Filipenses 1:6 e o aviso de copyright da NVI">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options.webp" width="360" alt="Editor do card: opções de estilo, link da Bíblia, copyright e imagem do versículo, com a prévia do card"><br>
+  <sub>À esquerda: o estilo <code>elegant</code>, com a versão NVI. À direita: o editor do card (aqui em inglês) com a imagem do versículo ligada (arte © YouVersion).</sub>
+</p>
 
 O card aparece em português ou inglês conforme o idioma do seu Home
 Assistant. Depois de atualizar a integração, recarregue o navegador (ou limpe
