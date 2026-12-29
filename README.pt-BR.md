@@ -4,7 +4,7 @@
 
 # 📖 Versículo do Dia para Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Validate](https://github.com/gugahdl/Bible-Home-Assistant/actions/workflows/validate.yml/badge.svg)](https://github.com/gugahdl/Bible-Home-Assistant/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -13,6 +13,11 @@
 Mostra o versículo bíblico do dia no Home Assistant, na(s) versão(ões) da
 Bíblia que você escolher (NVI, ARC, NIV, …). Coloque no painel, ouça em voz
 alta com TTS ou receba no celular toda manhã.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/verse-image-pt.webp" width="420" alt="Imagem do versículo em um painel do Home Assistant: Filipenses 1:6 sobre uma foto de folhas de outono"><br>
+  <sub>A <a href="#imagem-do-versículo">imagem do versículo</a> em um painel. Arte © YouVersion, não coberta pela licença deste repositório.</sub>
+</p>
 
 É uma integração personalizada do [Home Assistant](https://www.home-assistant.io/)
 que publica o versículo do dia como um sensor. Ela usa a **API da Plataforma
@@ -68,27 +73,29 @@ Se algo neste repositório ou na documentação parecer um lançamento oficial,
 
 ## Instalação (HACS)
 
-[![Abrir o Home Assistant e este repositório no HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gugahdl&repository=Bible-Home-Assistant&category=integration)
+1. No HACS, procure **Bible Verse of the Day** e baixe, ou abra direto por este
+   botão:
 
-O botão acima adiciona o repositório ao HACS com um clique. Ou manualmente:
+   [![Abrir o Home Assistant e este repositório no HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gugahdl&repository=Bible-Home-Assistant&category=integration)
 
-1. No HACS, abra o menu de três pontos → **Repositórios personalizados**.
-2. Adicione `https://github.com/gugahdl/Bible-Home-Assistant` com a categoria
-   **Integração**.
-3. Procure **Bible Verse of the Day** no HACS e baixe.
-4. **Reinicie o Home Assistant.**
-5. Vá em **Configurações → Dispositivos e serviços → Adicionar integração**
+2. **Reinicie o Home Assistant.**
+3. Vá em **Configurações → Dispositivos e serviços → Adicionar integração**
    e procure **Bible Verse of the Day**, ou use este botão:
 
    [![Abrir o Home Assistant e começar a configurar a integração.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=verse_of_the_day)
 
-6. Cole a sua **App Key** e escolha um **idioma** (ex.: `por`, `eng`, `spa`).
-7. Escolha **uma ou mais versões da Bíblia** na lista. Só aparecem as versões
+4. Cole a sua **App Key** e escolha um **idioma** (ex.: `por`, `eng`, `spa`).
+5. Escolha **uma ou mais versões da Bíblia** na lista. Só aparecem as versões
    liberadas para a sua App Key naquele idioma.
 
 Cada versão escolhida vira um dispositivo com o seu próprio sensor (ex.: um
 para NVI, outro para ARC). Adicione ou remova versões quando quiser pelo
-botão **Configurar** da integração. A App Key só é pedida uma vez, no passo 6.
+botão **Configurar** da integração. A App Key só é pedida uma vez, no passo 4.
+
+> **Não apareceu na busca do HACS?** Adicione como repositório personalizado:
+> no HACS, abra o menu de três pontos → **Repositórios personalizados** e
+> adicione `https://github.com/gugahdl/Bible-Home-Assistant` com a categoria
+> **Integração**. Depois continue do passo 1.
 
 ---
 
@@ -147,9 +154,16 @@ show_image: false     # imagem do versículo do dia (quando o YouVersion tem)
 | `elegant` | Degradê azul/roxo, versículo com serifa, referência em dourado. |
 | `compact` | Uma linha com ícone, bom para painel de celular. Tocar abre os detalhes. |
 
-O card aparece em português ou inglês conforme o idioma do seu Home
-Assistant. Depois de atualizar a integração, recarregue o navegador (ou limpe
-o cache) se o card não aparecer de primeira.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-elegant-pt.webp" width="330" alt="Card próprio no estilo elegant com Filipenses 1:6 e o aviso de copyright da NVI">
+  <img src="https://raw.githubusercontent.com/gugahdl/Bible-Home-Assistant/main/docs/images/card-options-pt.webp" width="360" alt="Editor do card: opções de estilo, link da Bíblia, copyright e imagem do versículo, com a prévia do card"><br>
+  <sub>À esquerda: o estilo <code>elegant</code>, com a versão NVI. À direita: o editor do card (aqui em inglês) com a imagem do versículo ligada (arte © YouVersion).</sub>
+</p>
+
+O card, o editor e o nome dele na lista de cards aparecem em português quando
+o Home Assistant está em português, e em inglês em qualquer outro idioma.
+Depois de atualizar a integração, recarregue o navegador (ou limpe o cache)
+se o card não aparecer de primeira.
 
 ## Painel: card Markdown
 

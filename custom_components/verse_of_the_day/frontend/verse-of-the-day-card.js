@@ -12,10 +12,14 @@
 const STYLES = ["classic", "elegant", "compact"];
 
 const LABELS = {
-  en: { title: "Verse of the day", picker: "Bible - Verse of the Day", open: "open in the Bible", unavailable: "Verse unavailable",
+  en: { title: "Verse of the day", picker: "Bible - Verse of the Day",
+        description: "Bible verse of the day in three styles: classic, elegant or compact.",
+        open: "open in the Bible", unavailable: "Verse unavailable",
         entity: "Verse sensor", style: "Style", classic: "Classic", elegant: "Elegant",
         compact: "Compact", show_link: "Show Bible link", show_copyright: "Show copyright", show_image: "Show verse image" },
-  pt: { picker: "Bíblia - Versículo do Dia", title: "Versículo do dia", open: "abrir na Bíblia", unavailable: "Versículo indisponível",
+  pt: { picker: "Bíblia - Versículo do Dia",
+        description: "Versículo bíblico do dia em três estilos: clássico, elegante ou compacto.",
+        title: "Versículo do dia", open: "abrir na Bíblia", unavailable: "Versículo indisponível",
         entity: "Sensor do versículo", style: "Estilo", classic: "Clássico", elegant: "Elegante",
         compact: "Compacto", show_link: "Mostrar link da Bíblia", show_copyright: "Mostrar copyright", show_image: "Mostrar imagem do versículo" },
 };
@@ -23,6 +27,14 @@ const LABELS = {
 function labels(hass) {
   const lang = (hass && hass.language) || "en";
   return lang.startsWith("pt") ? LABELS.pt : LABELS.en;
+}
+
+// For the spots where Home Assistant doesn't pass us hass (visual editor and
+// card picker): read the language from the app itself, never the browser's.
+// Portuguese only when Home Assistant is in Portuguese, English otherwise.
+function appLabels() {
+  const app = document.querySelector("home-assistant");
+  return labels(app && app.hass);
 }
 
 function plainText(value) {
@@ -105,16 +117,18 @@ class VerseOfTheDayCard extends HTMLElement {
   }
 
   static getConfigForm() {
+    const t = appLabels();
     return {
       schema: [
         { name: "entity", required: true,
           selector: { entity: { filter: { integration: "verse_of_the_day", domain: "sensor" } } } },
-        { name: "style", selector: { select: { mode: "dropdown", options: STYLES } } },
+        { name: "style", selector: { select: { mode: "dropdown",
+          options: STYLES.map((value) => ({ value, label: t[value] })) } } },
         { name: "show_link", selector: { boolean: {} } },
         { name: "show_copyright", selector: { boolean: {} } },
         { name: "show_image", selector: { boolean: {} } },
       ],
-      computeLabel: (schema, hass) => labels(hass)[schema.name] || schema.name,
+      computeLabel: (schema) => t[schema.name] || schema.name,
     };
   }
 
@@ -223,19 +237,15 @@ function getEntitySuggestion(hass, entityId) {
   }));
 }
 
-// The card picker is registered before Home Assistant hands us its
-// language, so use the browser's.
-const PICKER_PT = (navigator.language || "").toLowerCase().startsWith("pt");
-
 if (!customElements.get("verse-of-the-day-card")) {
   customElements.define("verse-of-the-day-card", VerseOfTheDayCard);
   window.customCards = window.customCards || [];
   window.customCards.push({
     type: "verse-of-the-day-card",
-    name: PICKER_PT ? "Bíblia - Versículo do Dia" : "Bible - Verse of the Day",
-    description: PICKER_PT
-      ? "Versículo bíblico do dia em três estilos: clássico, elegante ou compacto."
-      : "Bible verse of the day in three styles: classic, elegant or compact.",
+    // Getters: this runs before Home Assistant knows its language, so the
+    // text is chosen when the picker reads it.
+    get name() { return appLabels().picker; },
+    get description() { return appLabels().description; },
     preview: true,
     getEntitySuggestion,
     documentationURL: "https://github.com/gugahdl/Bible-Home-Assistant",
