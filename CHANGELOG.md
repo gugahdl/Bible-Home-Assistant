@@ -2,6 +2,16 @@
 
 🇧🇷 Português abaixo de cada versão. / English first, Portuguese below each version.
 
+## 1.0.1
+
+**English**
+- The **App Key field is now masked** (password field) when you set up the integration and when you re-authenticate.
+- Links now point to the renamed repository, `gugahdl/Bible-Home-Assistant`: documentation, issue tracker, card help, README install steps, badges and blueprint import.
+
+**Português**
+- O campo da **App Key agora fica escondido** (campo de senha) ao configurar a integração e ao reautenticar.
+- Os links agora apontam para o nome novo do repositório, `gugahdl/Bible-Home-Assistant`: documentação, página de problemas, ajuda do card, instalação e selos do README e importação do blueprint.
+
 ## 1.0.0
 
 First stable release.
